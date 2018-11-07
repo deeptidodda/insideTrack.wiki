@@ -1,4 +1,4 @@
-Welcome to the insideTrack wiki!\n
+Welcome to the insideTrack wiki!/n
 1.Anaconda Installation (There are two versions 3.7 and 2.7) I am using 3.7 
 https://www.anaconda.com/download/#download \n
 2. Once Anaconda is installed , you can download other tools like spyder from Navigator\n
